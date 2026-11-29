@@ -1,0 +1,149 @@
+{
+  "slug": "manhattan-beach-earthquake-aftershocks-omoris-law",
+  "law": "omoris-law",
+  "kind": "spike",
+  "status": "settled",
+  "signalOnset": "2026-11-28",
+  "detectedAt": "2026-11-29",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": {
+    "name": "Krishna Chagti",
+    "url": "https://conyso.com/founder/"
+  },
+  "title": "Why the Manhattan Beach Aftershocks Will Thin Out",
+  "h1": "How long will the Manhattan Beach aftershocks go on, and why do they thin out?",
+  "question": "After the magnitude 5.0 earthquake off Manhattan Beach on 28 November 2026, how quickly will the aftershocks die down?",
+  "answer": "They thin out fast at first and then slowly, without a fixed end date. The USGS says the aftershock rate is \"roughly inversely proportional to the time since the mainshock\", about 10 times as many on the first day as on the tenth. That is Omori's law, and it is what the USGS forecast for this quake is built on.",
+  "event": {
+    "name": "The magnitude 5.0 earthquake off Manhattan Beach, Los Angeles County, and its aftershocks",
+    "date": "2026-11-28"
+  },
+  "artefact": {
+    "text": "The USGS aftershock forecast for the Manhattan Beach earthquake, issued at 23:30 UTC on 28 November 2026. It gives the chance and likely number of aftershocks over a day, a week, a month and a year, and names its model and parameters.",
+    "url": "https://earthquake.usgs.gov/product/oaf/ci41581136/us/1795909237062/forecast.json",
+    "label": "Read the USGS forecast data"
+  },
+  "timeline": [
+    {
+      "date": "2026-11-28",
+      "text": "At 9:30 a.m. local time, a magnitude 5.0 earthquake strikes \"about 4 miles off the coast of Manhattan Beach in Los Angeles County\", at a depth of 7.6 miles, according to the USGS. \"Two smaller aftershocks followed minutes later.\"",
+      "source": 0
+    },
+    {
+      "date": "2026-11-28",
+      "text": "At 11:41 a.m. \"a strong aftershock struck\", \"measuring magnitude 4.5 in the same area\". A magnitude 4.0 follows at 2:08 p.m.",
+      "source": 0
+    },
+    {
+      "date": "2026-11-28",
+      "text": "State officials say \"more than 40 aftershocks have hit the area.\" The California Geological Survey says they \"should be expected to continue over the next days to weeks, decreasing in frequency with time.\" The Los Angeles Fire Department says \"no significant damage or injuries have been reported throughout the city.\"",
+      "source": 1
+    },
+    {
+      "date": "2026-11-28",
+      "text": "At 23:30 UTC the USGS issues an updated aftershock forecast. It gives a 99% chance of at least one magnitude 3 or larger aftershock in the next week, a 40% chance of magnitude 4 or larger, and a 5% chance of magnitude 5 or larger.",
+      "source": 2
+    }
+  ],
+  "mechanism": [
+    {
+      "h": "Most aftershocks come first",
+      "text": "Omori's law says aftershocks are most frequent right after the mainshock and fall off over time. In the first hours after 9:30 a.m. the area had two aftershocks within minutes, a 4.5 two hours later and a 4.0 in the afternoon. By that afternoon state officials counted \"more than 40\"."
+    },
+    {
+      "h": "The rate falls with time since the mainshock",
+      "text": "The USGS explains the rule its forecasts use: \"The rate of aftershocks decreases with time, such that the earthquake rate is roughly inversely proportional to the time since the mainshock. In other words, there are about 10 times as many aftershocks on the first day as on the tenth day.\" That is Omori's n(t) = k/(c + t). The California Geological Survey's advice for this quake says the same thing in plain words: \"decreasing in frequency with time\"."
+    },
+    {
+      "h": "The forecast is fitted to this sequence",
+      "text": "The forecast names its model, the \"Reasenberg-Jones (1989, 1994) aftershock model (Bayesian Combination)\". Its parameters include p = 0.83 and c = 0.0033, the exponent and time offset of the modified Omori law, n(t) = k/(c + t)^p, which Utsu proposed in 1961. A p below 1 means the decay is a little slower than the plain 1/t rule."
+    },
+    {
+      "h": "So the odds shrink as the window moves on",
+      "text": "Because the rate falls, most of the expected aftershocks sit early. The forecast's median count of magnitude 3 or larger aftershocks is 2 in the next day, 5 in the next week, 8 in the next month and 16 in the next year. The year adds only twice as many as the month, even though it is twelve times longer."
+    },
+    {
+      "h": "A big aftershock resets the clock a little",
+      "text": "The USGS notes that the rate of aftershocks is \"generally decreasing, although sometimes temporarily increasing after a significant aftershock. Therefore, the forecasts are updated\". The 4.5 at 11:41 a.m. was such an event, and the forecast was reissued that evening."
+    }
+  ],
+  "limits": [
+    "The law is about the average rate, not about any single aftershock. The USGS says \"The magnitudes of the aftershocks do not get smaller with time, only their rate changes\", so a strong aftershock is still possible later, just less likely in any given day.",
+    "The USGS pages we opened do not use the name Omori. They describe the rule (a rate roughly inversely proportional to time) and list the model's parameters; that these are Omori's law and its modified form is our reading, from the standard formula.",
+    "Sequences vary. Seismologist Lucy Jones told NBC Los Angeles \"It is having quite a few aftershocks\" and \"That's something that is extremely variable.\" A sequence can also turn out to be foreshocks: Jones said \"About 5% of the time it's followed by something larger in the next three days.\"",
+    "The counts in news reports differ (more than 40, more than 50, at least 15 of magnitude 2.5 or more) because they were taken at different times and use different size cut-offs. We have not used any of them to fit the decay."
+  ],
+  "faqs": [
+    {
+      "q": "When will the aftershocks stop?",
+      "a": "There is no fixed date. Under Omori's law the rate keeps falling but never quite reaches zero. The California Geological Survey said to expect them \"over the next days to weeks\", and NBC Los Angeles notes they \"can continue for days, weeks, months and even years.\""
+    },
+    {
+      "q": "Could a bigger earthquake still follow?",
+      "a": "Yes, but it is unlikely. The USGS forecast issued on the evening of 28 November put the chance of a magnitude 5 or larger in the next week at 5%, and Lucy Jones said \"Every earthquake has the potential to be a foreshock.\""
+    },
+    {
+      "q": "Why do the forecast numbers keep changing?",
+      "a": "The USGS updates the forecast as the sequence goes on, because the rate is \"generally decreasing, although sometimes temporarily increasing after a significant aftershock\", and because each update uses more data from this sequence."
+    }
+  ],
+  "predictions": [
+    {
+      "text": "If the rate keeps falling as Omori's law describes, the USGS catalogue will list fewer magnitude 2.5 or larger earthquakes within 10 km of the mainshock in the week 6 to 12 December 2026 than in the week 29 November to 5 December 2026. If the second week has as many or more, this was wrong.",
+      "checkBy": "2026-12-13",
+      "status": "open"
+    }
+  ],
+  "actions": [
+    "Expect most aftershocks in the first days, and fewer each day after that.",
+    "Do not read a quiet day as the end: a strong aftershock is still possible, just less likely each day.",
+    "Check the USGS forecast for the current odds, since it is updated as the sequence goes on."
+  ],
+  "whyItMatters": "Omori's law turns \"there will be aftershocks\" into numbers people can plan around. The USGS forecast for Manhattan Beach is the law at work: a rate that falls with time, fitted to this sequence and updated when a large aftershock bumps it up.",
+  "sources": [
+    {
+      "text": "Kieran Sullivan, \"5.0 Earthquake Shakes Manhattan Beach in LA\", Fox Weather, 28 Nov 2026",
+      "url": "https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger",
+      "checked": "2026-11-29",
+      "supports": "the time, location, depth and magnitude of the mainshock, the two aftershocks minutes later, the 4.5 at 11:41 a.m. and the 4.0 at 2:08 p.m."
+    },
+    {
+      "text": "Matt Lavietes, \"Multiple aftershocks follow 5-magnitude earthquake near L.A.\", NBC News, 28 Nov 2026",
+      "url": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+      "checked": "2026-11-29",
+      "supports": "more than 40 aftershocks, the California Geological Survey's advice that they will continue \"decreasing in frequency with time\", and the fire department's statement on damage and injuries"
+    },
+    {
+      "text": "USGS, aftershock forecast for the M5.0 Manhattan Beach earthquake (event ci41581136), issued 28 Nov 2026 23:30 UTC",
+      "url": "https://earthquake.usgs.gov/product/oaf/ci41581136/us/1795909237062/forecast.json",
+      "checked": "2026-11-29",
+      "supports": "the Reasenberg-Jones model, the parameters p = 0.83 and c = 0.0033, the one-week chances (99% for M3+, 40% for M4+, 5% for M5+) and the median counts for a day, week, month and year"
+    },
+    {
+      "text": "USGS Earthquake Hazards Program, \"Aftershock Forecast Overview\"",
+      "url": "https://earthquake.usgs.gov/data/oaf/overview.php",
+      "checked": "2026-11-29",
+      "supports": "the rate roughly inversely proportional to time, the ten times more aftershocks on day one than day ten, magnitudes not shrinking with time, the temporary increase after a significant aftershock and why forecasts are updated"
+    },
+    {
+      "text": "Jonathan Lloyd, \"Dozens of aftershocks follow Manhattan Beach earthquake. Here's what to expect\", NBC Los Angeles, 28 Nov 2026",
+      "url": "https://www.nbclosangeles.com/news/earthquakes/manhattan-beach-earthquake-aftershocks/3975857/",
+      "checked": "2026-11-29",
+      "supports": "Lucy Jones's quotes on how variable sequences are and on foreshocks, and that aftershocks can continue for days, weeks, months and even years"
+    },
+    {
+      "text": "Aftershock, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aftershock",
+      "checked": "2026-11-29",
+      "supports": "Omori's 1894 law and Utsu's 1961 modified version"
+    }
+  ],
+  "publisher": "The Law Tome is an independent, sourced reference of named laws and effects, written by Krishna Chagti. No ads, no account, nothing for sale on this page.",
+  "headings": {
+    "what": "What happened off Manhattan Beach?",
+    "how": "Why do the aftershocks thin out?",
+    "limits": "What does this not show?",
+    "faq": "What else are people asking?"
+  }
+}
