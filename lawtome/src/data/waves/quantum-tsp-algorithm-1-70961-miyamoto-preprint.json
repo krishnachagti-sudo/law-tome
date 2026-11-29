@@ -1,0 +1,123 @@
+{
+  "slug": "quantum-tsp-algorithm-1-70961-miyamoto-preprint",
+  "law": "the-traveling-salesman-problem",
+  "kind": "news",
+  "status": "settled",
+  "signalOnset": "2026-11-28",
+  "detectedAt": "2026-11-29",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "author": {
+    "name": "Krishna Chagti",
+    "url": "https://conyso.com/founder/"
+  },
+  "title": "Is There a Faster Quantum Algorithm for the Salesman?",
+  "h1": "Has a new quantum algorithm made the traveling salesman problem easier to solve exactly?",
+  "question": "Does the new quantum algorithm from Tsukuba make the traveling salesman problem easy?",
+  "answer": "No. A preprint posted on 25 November 2026 claims a quantum algorithm that finds the shortest tour in O*(1.70961^n) time, down from the O*(1.7274^n) bound set in 2018. If it holds, it is a real step, but the time still grows exponentially with the number of cities. It is not yet peer reviewed.",
+  "event": {
+    "name": "Masayuki Miyamoto posts the preprint \"Improved Quantum Algorithms for TSP and More\" on arXiv",
+    "date": "2026-11-25"
+  },
+  "artefact": {
+    "text": "The preprint is on arXiv, with the full abstract and the paper.",
+    "url": "https://arxiv.org/abs/2611.33730",
+    "label": "Read the preprint"
+  },
+  "timeline": [
+    {
+      "date": "2018-07-13",
+      "text": "Andris Ambainis and five colleagues post \"Quantum Speedups for Exponential-Time Dynamic Programming Algorithms\", a quantum algorithm that solves the traveling salesman problem in about 1.728^n steps.",
+      "source": 1
+    },
+    {
+      "date": "2026-11-25",
+      "text": "Masayuki Miyamoto posts a preprint claiming a running time of O*(1.70961^n), improving on the bound from the 2018 paper, given in the preprint as O*(1.7274^n).",
+      "source": 0
+    },
+    {
+      "date": "2026-11-28",
+      "text": "Quantum Zeitgeist reports that University of Tsukuba researchers \"achieved a new benchmark in solving the Travelling Salesman Problem\".",
+      "source": 2
+    }
+  ],
+  "mechanism": [
+    {
+      "h": "The exact problem is stuck at exponential time",
+      "text": "Finding the provably shortest tour through n cities with arbitrary distances is NP-hard. The preprint's own summary of the classical state of play: the dynamic programs of Bellman and of Held and Karp take O*(2^n) time, and \"no O(c^n)-time classical algorithm is known for any c<2.\""
+    },
+    {
+      "h": "Quantum search shaves the base, not the shape",
+      "text": "In 2018 Ambainis and colleagues combined Grover search with that dynamic programming and got the base of the exponent down from 2 to about 1.728. A quantum computer speeds up the search over part of the subsets; it does not remove the exponential growth."
+    },
+    {
+      "h": "The new claim splits the tour into four pieces",
+      "text": "Miyamoto's abstract says the algorithm decomposes the optimal tour \"into four consecutive subpaths of different sizes\", computes their best values with dynamic programming built on set systems from recent classical work, and uses amplitude amplification to boost the chance of success. The claimed result is a base of 1.70961."
+    },
+    {
+      "h": "The improvement is real but small, which is the point",
+      "text": "Going from 1.7274 to 1.70961 is a gain in the third significant figure of the base. Over many cities that compounds, but every added city still multiplies the work by about 1.71. That is the signature of the problem: progress comes as slightly smaller exponential bases, not as a jump to polynomial time."
+    }
+  ],
+  "predictions": [
+    {
+      "text": "No classical algorithm solving the general traveling salesman problem in O*(c^n) time for some c below 2 will be published by 31 December 2027. A peer-reviewed paper or arXiv preprint giving one, not later withdrawn, would prove this wrong.",
+      "checkBy": "2027-12-31",
+      "status": "open"
+    }
+  ],
+  "limits": [
+    "It is a single-author preprint, posted on 25 November 2026 and not yet peer reviewed. Improved bounds in this area are checked line by line by other researchers, and none had commented publicly when this page was written.",
+    "It is a statement about worst-case running time on a quantum computer, ignoring polynomial factors. It does not describe a program anyone has run, and no existing quantum computer can run it for interesting numbers of cities.",
+    "It says nothing about practical routing. Exact solvers like Concorde and good heuristics already handle very large real instances; the bound matters for the theory of how hard the problem is in the worst case.",
+    "The coverage we found is one aggregator post. We read the preprint's abstract ourselves; the details of the proof are beyond what this page checks."
+  ],
+  "faqs": [
+    {
+      "q": "Does this mean quantum computers can solve the traveling salesman problem?",
+      "a": "They could solve it exactly, as classical computers can, but still in exponential time. The claimed algorithm needs about 1.71^n steps instead of 2^n, before polynomial factors. That is faster in the worst case, not easy."
+    },
+    {
+      "q": "Does this say anything about P versus NP?",
+      "a": "No. An exponential-time algorithm, however much faster, leaves that question where it was. It would take a polynomial-time algorithm, or a proof that none exists, to settle it."
+    },
+    {
+      "q": "What does the O* mean?",
+      "a": "It hides polynomial factors and keeps only the exponential part, which is what dominates as the number of cities grows. Two algorithms are compared by the base of that exponential term."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Masayuki Miyamoto, \"Improved Quantum Algorithms for TSP and More\", arXiv:2611.33730, submitted 25 Nov 2026",
+      "url": "https://arxiv.org/abs/2611.33730",
+      "checked": "2026-11-29",
+      "supports": "the submission date, the O*(1.70961^n) and O*(1.7274^n) bounds, the classical O*(2^n) dynamic programs and the line that no c<2 classical algorithm is known, the four-subpath decomposition, set systems and amplitude amplification"
+    },
+    {
+      "text": "Andris Ambainis, Kaspars Balodis, Jānis Iraids, Martins Kokainis, Krišjānis Prūsis and Jevgēnijs Vihrovs, \"Quantum Speedups for Exponential-Time Dynamic Programming Algorithms\", arXiv:1807.05209, submitted 13 Jul 2018",
+      "url": "https://arxiv.org/abs/1807.05209",
+      "checked": "2026-11-29",
+      "supports": "the 2018 date and the O*(1.728^n) quantum algorithm for the traveling salesman problem"
+    },
+    {
+      "text": "\"Tsukuba Team finds faster quantum algorithm for travelling salesman problem\", Quantum Zeitgeist, 28 Nov 2026",
+      "url": "https://quantumzeitgeist.com/quantum-algorithm-for-traveling-salesman-problem-optimization/",
+      "checked": "2026-11-29",
+      "supports": "the 28 November coverage and the University of Tsukuba affiliation"
+    }
+  ],
+  "actions": [
+    "Read a claimed speedup on a hard problem as a change in the exponent's base, and ask whether the growth is still exponential.",
+    "Treat a new bound in a preprint as a claim until other researchers have checked it.",
+    "For real routing work, keep using exact solvers and heuristics; worst-case bounds rarely change what works in practice."
+  ],
+  "whyItMatters": "The traveling salesman problem is the standard example of a problem that is easy to state and hard to solve exactly. For decades the progress on it has come as small cuts to an exponential base, classical or quantum. This preprint, if it holds, is one more such cut, and it shows how stubborn the exponential is.",
+  "publisher": "The Law Tome is an independent, sourced reference of named laws and effects, written by Krishna Chagti. No ads, no account, nothing for sale on this page.",
+  "headings": {
+    "what": "What does the Tsukuba preprint claim?",
+    "how": "Why is the gain from 1.7274 to 1.70961 a big deal and a small one?",
+    "calc": "What would the numbers look like?",
+    "limits": "What does this preprint not show?",
+    "faq": "What else are people asking?"
+  }
+}
