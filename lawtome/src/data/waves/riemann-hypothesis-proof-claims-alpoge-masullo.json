@@ -7,7 +7,7 @@
   "signalOnset": "2026-11-20",
   "detectedAt": "2026-11-21",
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-30",
   "author": {
     "name": "Krishna Chagti",
     "url": "https://conyso.com/founder/"
@@ -70,6 +70,11 @@
       "date": "2026-11-25",
       "text": "A shorter version of the Lean proof is posted on GitHub, \"based on Levent Alpöge's, with Claude\" and made with colleagues at Anthropic, in a readable edition of about 300,000 lines and a compact one of about 76,000. Its README says it \"has passed machine checks only\" and \"No mathematician has read it through, and no paper comes with it.\"",
       "source": 11
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Axiom announces that it has proved the Extended Riemann Hypothesis for the Dedekind zeta functions of totally real and CM fields, in Lean. Its repository says the proof \"is conditional on three published theorems, which enter as axioms\", and Digg notes the announcement does not by itself establish that the proof is correct.",
+      "source": 13
     }
   ],
   "mechanism": [
@@ -200,6 +205,18 @@
       "url": "https://github.com/lsernau/grh-lean",
       "checked": "2026-11-26",
       "supports": "the shorter version \"based on Levent Alpöge's, with Claude\", its two editions of about 300,000 and about 76,000 lines, and that it \"has passed machine checks only\" and \"No mathematician has read it through\""
+    },
+    {
+      "text": "\"erh-totally-real\", GitHub repository AxiomMath/erh-totally-real",
+      "url": "https://github.com/AxiomMath/erh-totally-real",
+      "checked": "2026-11-30",
+      "supports": "a Lean 4 proof for the Dedekind zeta function of every totally real number field, and that \"The proof is conditional on three published theorems, which enter as axioms\" (Yuan and Zhang 2018; Dasgupta and Kakde 2023; Dasgupta, Kakde, Silliman and Wang, arXiv:2310.16399)"
+    },
+    {
+      "text": "\"Axiom claims Extended Riemann Hypothesis proof for totally real and CM fields\", Digg, 29 Nov 2026",
+      "url": "https://digg.com/ai/4bjv16rp",
+      "checked": "2026-11-30",
+      "supports": "the date of Axiom's 29 Nov announcement, its claim to have proved the Extended Riemann Hypothesis for Dedekind zeta functions of totally real and CM fields, and that the posts \"don't establish the proof's correctness\""
     }
   ],
   "publisher": "The Law Tome is an independent, sourced reference of named laws and effects, written by Krishna Chagti. No ads, no account, nothing for sale on this page.",
