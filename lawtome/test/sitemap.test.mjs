@@ -191,7 +191,9 @@ const EXPECTED_LOCS = 1 + LAW_COUNT + 1 + CAT_COUNT + 1 + 5 + 1 + COMPARE_COUNT 
 
 test('build emits a well-formed sitemap.xml listing crawlable pages only', async () => {
   const out = await mkdtemp(join(tmpdir(), 'lt-sm-'));
-  await buildSite({ dataDir:'src/data/laws', catFile:'src/data/categories.json', assetsDir:'src/assets', out, base:'/lawtome/', origin:'https://conyso.com' });
+  // The page-class count below is about which pages exist, so the search index
+  // policy (build/index-policy.mjs, tested on its own) is switched off here.
+  await buildSite({ dataDir:'src/data/laws', catFile:'src/data/categories.json', assetsDir:'src/assets', out, base:'/lawtome/', origin:'https://conyso.com', indexPolicy: false });
   const sm = await readFile(join(out, 'sitemap.xml'), 'utf8');
   assert.match(sm, /^<\?xml/);
   // The real corpus carries images, so the urlset also declares the image

@@ -77,6 +77,7 @@ import { quoteCardSvg, renderPng, siteCardSvg, scoreCardSvg, findingCardSvg } fr
 import { wavePage, waveCardSvg, waveHeroSvg, waveTallSvg, takeoverActive, wildHubPage, wildFeed, waveMarkdown, wildLlms, wildStrip } from '../src/templates/wave.mjs';
 import { readdirSync, existsSync } from 'node:fs';
 import { buildSitemap } from './sitemap.mjs';
+import { makeIndexPolicy, applyNoindex } from './index-policy.mjs';
 import { buildLlmsIndex, buildLlmsFull, buildLawMarkdown } from './llms.mjs';
 import { buildFeed } from './feed.mjs';
 import { changeDates } from './changes.mjs';
@@ -1188,6 +1189,19 @@ export async function buildSite(opts) {
     // manifest must never be able to fail a deploy.
   }
 
+  // Search index policy: noindex,follow the templated sections and keep them
+  // out of the sitemap (build/index-policy.mjs).
+  // opts.indexPolicy === false turns it off (the sitemap count test does).
+  let indexPolicy = null;
+  if (opts.indexPolicy !== false) {
+    try { indexPolicy = JSON.parse(await readFile(join(dirname(dataDir), 'index-policy.json'), 'utf8')); }
+    catch { /* no policy: index everything */ }
+  }
+  const noindexed = makeIndexPolicy(indexPolicy);
+  for (const [p, html] of PAGES) {
+    if (p.endsWith('.html') && typeof html === 'string' && noindexed(urlKey(p, out))) PAGES.set(p, applyNoindex(html));
+  }
+
   const htmlPages = {};
   for (const [p, html] of PAGES) {
     if (p.endsWith('.html') && typeof html === 'string') htmlPages[urlKey(p, out)] = html;
@@ -1215,7 +1229,7 @@ export async function buildSite(opts) {
   const sitePrefixes = [`${origin}${base}`, base].filter((p) => p && p !== '/');
   const { dates, manifest: nextManifest, changed } = resolveLastmod(htmlPages, prevManifest, buildDate, sitePrefixes);
 
-  PAGES.set(join(out, 'sitemap.xml'), buildSitemap(paths, `${origin}${base}`, dates, imagesByPath));
+  PAGES.set(join(out, 'sitemap.xml'), buildSitemap(paths.filter((k) => !noindexed(k)), `${origin}${base}`, dates, imagesByPath));
 
   await Promise.all([...PAGES].map(async ([p, data]) => {
     await mkdir(dirname(p), { recursive: true });
