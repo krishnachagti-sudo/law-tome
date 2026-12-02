@@ -27,6 +27,9 @@ Read `autopublish.json` first. If `enabled` is not `true`, publish nothing:
 write the pack with recommendations only, as drafts. The caps in it
 (`maxExamplesPerDay`, `maxPagesPerDay`, `maxPagesPerWeek`) override JUDGE.md
 only if they are lower. Count this week's pages from `decisions.json`.
+A page cap of 0 means no new case pages and no case-page backfill: publish
+examples only, and list the catches that would have had a page under
+"Case pages held (paused)" in the pack and the email.
 
 ## Carried over: publish what earlier packs already verified
 
