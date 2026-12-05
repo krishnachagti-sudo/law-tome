@@ -12,6 +12,16 @@
   "mechanism": "The conjecture is about recognizing the three-sphere from a single simple property. In two dimensions the analogous fact is classical and intuitive: a closed surface with no holes, on which every loop can be shrunk to a point, must be an ordinary two-sphere, as opposed to a torus or a surface of higher genus, which have loops that cannot be contracted. Poincaré asked whether the same characterization holds one dimension up, for three-manifolds: is a closed three-manifold in which every loop contracts necessarily a three-sphere? The difficulty is that three-dimensional topology is far richer and less visualizable than two-dimensional, and direct approaches failed for decades. The successful strategy, due to Richard Hamilton and completed by Grigori Perelman, was geometric and dynamic rather than purely topological. Hamilton introduced Ricci flow, a process that evolves the geometry of a manifold over time by smoothing out its curvature, in analogy with the way heat flow evens out temperature, with the hope that the flow would deform any simply connected three-manifold into a round three-sphere. The obstacle is that the flow can develop singularities, regions where the curvature blows up, and Perelman's decisive contribution was a deep analysis of these singularities and a technique of Ricci flow with surgery, cutting out and repairing the singular regions in a controlled way so that the flow can be continued and the manifold's structure understood. This established not only the Poincaré conjecture but Thurston's geometrization conjecture, which classifies all closed three-manifolds, and the proof was carefully verified by the community over the following years.",
   "examples": [
     {
+      "tag": "In the wild · Dec 2026",
+      "text": "On 4 December 2026 OpenAI posted a preprint, credited to an internal AI model, whose abstract opens \"We disprove the smooth four-dimensional Poincaré conjecture\"; it has not been peer reviewed or checked by outside topologists. The claim is about a cousin of the conjecture Perelman proved: Freedman showed in 1982 that a four-dimensional homotopy sphere is always topologically a sphere, and the preprint says some of them cannot be smoothly reshaped into the standard one.",
+      "date": "2026-12-04",
+      "source": {
+        "text": "OpenAI preprint, 4 Dec 2026",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "checked": "2026-12-05"
+      }
+    },
+    {
       "tag": "The two-dimensional analogue",
       "text": "A closed surface with no holes, on which every loop shrinks to a point, must be an ordinary two-sphere, unlike a torus."
     },
