@@ -12,6 +12,16 @@
   "mechanism": "The abc conjecture captures a subtle constraint on how addition and multiplication interact among the integers. Given coprime positive integers with a plus b equals c, one measures the multiplicative complexity of the triple by the radical of abc, the product of the distinct primes dividing a, b, or c, which ignores how many times each prime appears. The conjecture says that this radical cannot be much smaller than c, except in finitely many cases for any fixed tolerance: for every epsilon greater than zero, only finitely many coprime triples have c larger than the radical of abc to the power one plus epsilon. In other words, a sum c that is highly divisible by small primes to high powers, making the radical small relative to c, is exceptional and rare. The power of the conjecture lies in how much it would imply. Because many deep statements in number theory can be reduced to bounding solutions of equations of the form a plus b equals c, a proof of the abc conjecture would yield, often quickly, results that are otherwise very hard: asymptotic or large-exponent versions of Fermat's Last Theorem, Faltings's theorem on rational points on curves, Roth's theorem in Diophantine approximation, and the Fermat-Catalan conjecture, among others. This explosive strength is why the conjecture is prized. Its status, however, is clouded by controversy: Shinichi Mochizuki posted a very long and difficult claimed proof in 2012, using an elaborate new framework, but in 2018 Peter Scholze and Jakob Stix argued there is a serious, unfixable gap near a key step, Mochizuki disputes this, and although the work was published in 2021 in a journal Mochizuki edits, the broader community has not accepted it, so the conjecture remains generally regarded as unresolved.",
   "examples": [
     {
+      "tag": "In the wild · Dec 2026",
+      "text": "On 12 December 2026 a manuscript in OpenAI's public math repository, presented as a proof of the abc conjecture over every number field, reached the Hacker News front page, with OpenAI's notes saying a Lean formalization proves the headline statement. No outside mathematician had checked it at the time of reporting, and mathematicians still have to confirm that the formal statement matches the conjecture as normally stated, so the bound on c against the radical of abc stays a conjecture until they do.",
+      "date": "2026-12-12",
+      "source": {
+        "text": "Let's Data Science, 12 Dec 2026",
+        "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be",
+        "checked": "2026-12-13"
+      }
+    },
+    {
       "tag": "The radical",
       "text": "The radical of abc is the product of the distinct primes dividing abc, ignoring how many times each prime appears."
     },
