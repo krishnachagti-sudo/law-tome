@@ -12,6 +12,16 @@
   "mechanism": "The difficulty is that a single clean statement conceals infinitely many separate cases, one for each exponent, and no elementary method dispatches them all. Progress came case by case: Fermat himself proved the exponent four using his method of infinite descent, Euler settled the cube, and Sophie Germain, Dirichlet, Legendre, and Kummer extended the range with ever deeper number theory, Kummer covering all so-called regular primes with his theory of ideal numbers. It suffices to prove the theorem for the exponent four and for every odd prime, since any other exponent shares a factor with one of these. The final proof came from an unexpected direction: Andrew Wiles proved that certain elliptic curves are modular, which by Ribet's theorem forces a solution to Fermat's equation to be impossible.",
   "examples": [
     {
+      "tag": "In the wild · Dec 2026",
+      "text": "On 14 December 2026 OpenAI posted a model-generated manuscript to its public math repository claiming a proof of Beal's conjecture, that x to the i plus y to the j equals z to the k with every exponent at least three forces x, y and z to share a prime factor, and saying the equal-exponent case gives a new proof of Fermat's Last Theorem. Fermat's equation is the case where all three exponents match, and dividing out any shared factor leaves a solution with no common prime, which Beal's statement rules out; OfficeChai reported that a Lean formalization in the same release proves the theorem this way, as a corollary of Beal, but the work is an unrefereed preprint that mathematicians have yet to check.",
+      "date": "2026-12-14",
+      "source": {
+        "text": "OfficeChai, 15 Dec 2026",
+        "url": "https://officechai.com/ai/openai-beals-conjecture/",
+        "checked": "2026-12-15"
+      }
+    },
+    {
       "tag": "In the wild · Nov 2026",
       "text": "On 9 November 2026 Anthropic said a team of 1,000 Claude Fable 5.2 agents formalized the proof of Fermat's Last Theorem in the Lean language in about 30 hours, starting from lemmas its first, 11-day formalization had already proved. The figures are the company's own. The theorem takes one line to state, yet checking its proof every step of the way by machine is still a job measured in days and hours.",
       "date": "2026-11-09",
