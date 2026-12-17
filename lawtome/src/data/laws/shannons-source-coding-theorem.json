@@ -11,6 +11,16 @@
   "mechanism": "Entropy measures the average information content, or average surprise, of a source, computed from the probabilities of its symbols. As the block length grows, almost all sequences a source emits fall into a typical set of roughly a fixed size, and because only those carry essentially all the probability, indexing them needs about the entropy in bits per symbol. Compression can approach the entropy arbitrarily closely over long blocks, but generally cannot beat it: an optimal code's average length sits between the entropy and one bit above it.",
   "examples": [
     {
+      "tag": "In the wild · Dec 2026",
+      "text": "On 15 December 2026 Voyage AI described ilogs, a lossless text compressor that pairs a small language model with arithmetic coding, and reported 1.4 times better compression than the best baseline it tested (paq8px) on agent logs and Wikipedia, with its ratios leaving out the 400 MB model itself. The model gives each possible next token a probability and arithmetic coding uses that probability to store the token in fewer bits, so a better predictor brings the file closer to the text's entropy, the floor this theorem says no lossless code can go below.",
+      "date": "2026-12-15",
+      "source": {
+        "text": "Voyage AI, 15 Dec 2026",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+        "checked": "2026-12-17"
+      }
+    },
+    {
       "tag": "Why text compresses",
       "text": "English has far less than the information of random letters (its per-character entropy is low because of redundancy), which is why compressors like gzip can shrink text substantially while random data barely budges."
     },
