@@ -8,6 +8,16 @@
   "mechanism": "The P versus NP problem formalizes the intuitive gap between finding a solution and checking one. Many problems have the feature that a proposed answer can be verified efficiently even though finding the answer seems to require searching an astronomically large space of possibilities. Given a filled-in Sudoku or a satisfying assignment for a logical formula, one can quickly confirm it works; the hard part is producing it. NP captures exactly the problems with efficiently checkable solutions, and P captures those with efficiently findable ones, so P versus NP asks whether checkability implies findability. The key to the problem is NP-completeness and polynomial-time reduction. A reduction transforms one problem into another efficiently, so that a fast algorithm for the second yields a fast algorithm for the first; the NP-complete problems are those in NP to which every NP problem reduces, making them the hardest in the class and all equivalent in difficulty. The Cook-Levin theorem established the first NP-complete problem, Boolean satisfiability, or SAT, and Karp then showed that twenty-one natural problems, in his 1972 paper Reducibility Among Combinatorial Problems, are NP-complete, including the traveling salesman decision problem, graph coloring, the knapsack problem, the Hamiltonian path problem, and subset sum. The upshot is that if any single NP-complete problem could be solved in polynomial time, then P would equal NP and all of them could be, whereas if any one of them provably cannot, then P is not NP. The formal problem was stated in Cook's 1971 paper The Complexity of Theorem-Proving Procedures, and the underlying question was raised in a 1956 letter from Kurt Godel to John von Neumann.",
   "examples": [
     {
+      "tag": "In the wild · Dec 2026",
+      "text": "On 26 October 2026 OpenAI and Anthropic separately presented algorithms that solve 3SAT, an NP-complete problem, in subexponential time, which Quanta Magazine's 21 December report calls a disproof of the exponential time hypothesis, long a pillar of complexity theory. The algorithms are still far from polynomial, so P versus NP stays open, but because every NP problem reduces to 3SAT, Quanta notes they have brought the belief that NP is larger than P into doubt.",
+      "date": "2026-12-21",
+      "source": {
+        "text": "Quanta Magazine, 21 Dec 2026",
+        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+        "checked": "2026-12-24"
+      }
+    },
+    {
       "tag": "Verifying versus finding",
       "text": "Checking a completed jigsaw or a filled-in Sudoku is easy, but finding the solution from scratch can be enormously hard: the everyday shape of the gap between verifying and solving."
     },
