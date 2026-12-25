@@ -8,6 +8,16 @@
   "mechanism": "Bugs surface faster as the number of independent reviewers and testers grows. Open source exposes the code to a wide, distributed base of users and co-developers, so problems get characterised quickly even when no single person understands the whole system: peer review at scale. Raymond's fuller statement: given a large enough beta-tester and co-developer base, almost every problem will be characterised quickly and the fix obvious to someone.",
   "examples": [
     {
+      "tag": "In the wild · Dec 2026",
+      "text": "On 24 December 2026 Google Security reported a backdoor in the open-source anacron scheduler, hidden in a bug fix that added hash checks and present since December 2025, which let an attacker run a matching payload as root. The code sat in public for about a year and was found only during a deliberate audit of Debian packages: openness made review possible, but it took dedicated reviewers actually looking to find it.",
+      "date": "2026-12-24",
+      "source": {
+        "text": "Openwall oss-security, 24 Dec 2026",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "checked": "2026-12-25"
+      }
+    },
+    {
       "tag": "The Linux kernel",
       "text": "The archetypal case Raymond drew on and named the law after: a large distributed base of contributors and testers surfaces and fixes defects rapidly across releases, the bazaar model in action."
     },
